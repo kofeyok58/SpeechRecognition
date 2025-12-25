@@ -1,0 +1,13 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // Выбирайте совместимую с вашей версией Gradle версию.
+        // Пример для Android Studio Giraffe (2023.3.2) → AGP 8.5.0:
+        classpath "com.android.tools.build:gradle:8.5.0"
+
+    }
+}
+

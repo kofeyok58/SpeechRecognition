@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+    </style>
+    <style name="GrayButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <!-- Серый фон -->
+        <item name="android:backgroundTint">@color/gray_input</item>
+        <!-- Белый цвет текста -->
+        <item name="android:textColor">@color/white</item>
+        <!-- Убираем рамку (по желанию) -->
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <color name="gray_input">#335970</color>
+
+</resources>

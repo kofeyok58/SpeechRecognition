@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#233d4d"
+    android:padding="34dp"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <TextView
+    android:id="@+id/textTitle"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:letterSpacing="0.02"
+    android:text="@string/title"
+    android:textColor="@color/white"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.textfield.TextInputLayout
+    android:id="@+id/tilResult"
+    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:layout_marginTop="16dp"
+    app:boxStrokeColor="@color/white"
+    app:boxStrokeWidth="1dp"
+    app:boxStrokeWidthFocused="2dp"
+    app:endIconMode="custom"
+    app:endIconDrawable="@drawable/ic_copy"
+    app:endIconTint="#7aa7c2"
+        app:hintEnabled="false"
+    app:endIconContentDescription="@string/btn_copy"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintHeight_percent="0.35"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@+id/textTitle">
+
+        <EditText
+            android:id="@+id/etResult"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/rounded_edittext"
+            android:gravity="top|start"
+            android:hint="@string/state_ready_hint"
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/white"
+            android:textColorHint="#7AA7C2"
+            android:textSize="18sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+    android:id="@+id/tvStatus"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/state_ready"
+    android:textSize="16sp"
+    android:textColor="@color/white"
+    app:layout_constraintTop_toBottomOf="@id/tilResult"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="12dp"/>
+
+    <FrameLayout
+    android:id="@+id/flMicContainer"
+    android:layout_width="250dp"
+    android:layout_height="250dp"
+    android:layout_marginTop="24dp"
+    android:background="@drawable/circle_bg"
+    app:layout_constraintTop_toBottomOf="@id/tvStatus"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintVertical_bias="0.5">
+
+    <ImageButton
+        android:id="@+id/btnMic"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_mic"
+        android:contentDescription="@string/btn_start"
+        app:tint="@android:color/white"/>
+    </FrameLayout>
+
+    <com.google.android.material.button.MaterialButton
+    android:id="@+id/btnContinue"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:text="@string/btn_continue"
+    style="@style/GrayButton"
+    android:visibility="gone"
+    app:layout_constraintTop_toBottomOf="@id/flMicContainer"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toStartOf="@id/btnStop"
+    app:layout_constraintHorizontal_weight="1"
+    android:layout_marginTop="12dp"/>
+
+    <com.google.android.material.button.MaterialButton
+    android:id="@+id/btnStop"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:text="@string/btn_stop"
+    style="@style/GrayButton"
+    android:visibility="gone"
+    app:layout_constraintTop_toBottomOf="@id/flMicContainer"
+    app:layout_constraintStart_toEndOf="@id/btnContinue"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintHorizontal_weight="1"
+    android:layout_marginTop="12dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
